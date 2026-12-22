@@ -16,7 +16,7 @@ La traducción se reparte como **parche**: no incluye el juego. Necesitas tu pro
 
 ## Estado
 
-Última versión: **[v1.0 — Primera versión](../../releases/tag/v1.0)**. Estado: **en revisión**.
+Última versión: **[v1.1 — Cartas y subtítulos](../../releases/tag/v1.1)**. Estado: **en revisión**.
 
 | Parte | Estado |
 |---|---|
@@ -35,14 +35,18 @@ en castellano. Los subtítulos de las escenas que en la USA no tenían ninguno s
 se oye en inglés** (transcrito automáticamente), con el guion japonés del disco como apoyo; el resto, desde
 la versión americana. Traducción y revisión asistidas por IA, sin revisión humana independiente.
 
-Fuera del texto, el parche hace tres cambios en el ejecutable: activa los subtítulos de las escenas y de los
+El parche ajusta la posición de las cartas y los subtítulos. También activa los subtítulos de las escenas y de los
 vídeos, dibuja el contorno negro de los subtítulos de escena (en la versión USA no llegaba a pintarse y el
 texto blanco no se leía sobre fondos claros) y pone la fecha de las partidas guardadas en formato
 día/mes/año.
 
 ### Cómo se ha comprobado
 
-Todo en emulador (Dolphin, núcleo libretro), no en una GameCube real:
+Los subtítulos de las escenas en tiempo real pasan a la franja inferior. Los vídeos conservan su posición. Se han eliminado los restos de texto que aparecían en las cartas de las palomas y se ha reducido el espacio entre líneas para que se lea la octava línea.
+
+Se probaron la introducción y la escena del vestíbulo en Dolphin. Se verificaron las 69 páginas directamente en los datos de ambos discos. Queda comprobar la lectura dentro de la partida y en Wii con Nintendont.
+
+En la versión 1.0 también se comprobó lo siguiente en Dolphin.
 
 - **Jugado desde partida nueva** en el disco 1: avisos de inicio, título, opciones, dificultad, la ficha de
   la misión, la escena inicial, el tutorial de controles completo, el capítulo «Angel» en el edificio Celtic
@@ -93,15 +97,19 @@ Hay **un parche por disco**. Aplica cada uno a su disco.
 4. Aplica cada parche a su disco:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**:
-     `xdelta3 -d -s "Killer 7 (USA) (Disc 1).iso" Killer7.ES.v1.0.Disco1.xdelta "Killer 7 (ES) (Disc 1).iso"`
+     `xdelta3 -d -s "Killer 7 (USA) (Disc 1).iso" Killer7.ES.v1.1.Disco1.xdelta "Killer 7 (ES) (Disc 1).iso"`
      (y lo mismo con el disco 2 y su parche)
-5. Para **v1.0**, los discos resultantes tienen el mismo tamaño y estos MD5:
-   disco 1 **`f60a114b7400041de60b5d06e690c281`**, disco 2 **`6b2818d62aec47c6fb1ffb8cdf189afa`**.
+5. Para **v1.1**, los discos resultantes tienen el mismo tamaño y estos MD5:
+   disco 1 **`39b7082bb3e8a497a0cf5e84be5ce51b`**, disco 2 **`81a5be242f067fa9ac3ab40fd45f8f60`**.
 6. Carga los discos traducidos en tu emulador (probado en Dolphin) o en tu cargador habitual.
 
 Aplica cada versión sobre los **discos originales**, no sobre unos ya traducidos.
 
 ## Cambios
+
+### v1.1 — Cartas y subtítulos
+
+Los subtítulos de las escenas en tiempo real pasan a la franja inferior. Los vídeos conservan su posición. Se han eliminado los restos de texto que aparecían en las cartas de las palomas y se ha reducido el espacio entre líneas para que se lea la octava línea.
 
 ### v1.0 — 13 de octubre de 2026
 - Primera versión: killer7 en castellano, con subtítulos en todas las escenas habladas y en los vídeos.
